@@ -80,17 +80,11 @@ enable_force_move: True
 ##### SuperPINDA on LDO Nitehawk SB V1
 #[include prusawire/probes/super_pinda__ldo_nitehawk_sb.cfg]
 
-##### E3D PZ Probe on LDO Nitehawk SB V1
-#[include prusawire/probes/e3d_pz_probe__ldo_nitehawk_sb.cfg]
-
 ##### Omron Probe on LDO Nitehawk SB V1
 #[include prusawire/probes/omron__ldo_nitehawk_sb.cfg]
 
 ##### SuperPINDA on LDO Nitehawk SB V2
 #[include prusawire/probes/super_pinda__ldo_nitehawk_sb_v2.cfg]
-
-##### E3D PZ Probe on LDO Nitehawk SB V2
-#[include prusawire/probes/e3d_pz_probe__ldo_nitehawk_sb_v2.cfg]
 
 ##### Omron Probe on LDO Nitehawk SB V2
 #[include prusawire/probes/omron__ldo_nitehawk_sb_v2.cfg]
@@ -100,9 +94,6 @@ enable_force_move: True
 
 ##### SuperPINDA on BTT SB2209 CAN
 #[include prusawire/probes/super_pinda__btt_sb2209_can.cfg]
-
-##### E3D PZ Probe on BTT SB2209 USB
-#[include prusawire/probes/e3d_pz_probe__btt_sb2209_usb.cfg]
 
 ##### Omron Probe on BTT SB2209 USB
 #[include prusawire/probes/omron__btt_sb2209_usb.cfg]
